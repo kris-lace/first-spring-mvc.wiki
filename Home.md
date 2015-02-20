@@ -7,3 +7,4 @@ Right now I am just updating the master directly to combine the:
 2. Into the pattern of the template MVC project I started with e.g. `HelloController`
 
 Once I get the basic tests working and a stable project I will create branches for new updates.
+Update: test simple working
