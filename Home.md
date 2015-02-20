@@ -8,3 +8,7 @@ Right now I am just updating the master directly to combine the:
 
 Once I get the basic tests working and a stable project I will create branches for new updates.
 Update: test simple working
+
+TODO:
+The [libraryService](https://github.com/kris-lace/first-spring-mvc/blob/master/src/main/java/com/springapp/mvc/Controller/HelloController.java#L35) here is null during tests. 
+
