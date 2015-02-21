@@ -10,5 +10,5 @@ Once I get the basic tests working and a stable project I will create branches f
 Update: test simple working
 
 TODO:
-The [libraryService](https://github.com/kris-lace/first-spring-mvc/blob/master/src/main/java/com/springapp/mvc/Controller/HelloController.java#L35) here is null during tests. 
+The [libraryService](https://github.com/kris-lace/first-spring-mvc/blob/master/src/main/java/com/springapp/mvc/Controller/HelloController.java#L35) here is null during tests. Add @autowired or @inject
 
