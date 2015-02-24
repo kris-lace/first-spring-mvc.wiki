@@ -10,10 +10,15 @@ Once I get the basic tests working and a stable project I will create branches f
 Update: test simple working
 
 TODO:
+
 Documentation 
+
 Test content with regex (contains 'success' otherwise, just do string w/e)
+
 All tests to PASSING
+
 ...
+
 Front end
 
 
